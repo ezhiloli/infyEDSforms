@@ -1,5 +1,11 @@
 mountpoints:
   /:
+<<<<<<< HEAD
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
     type: "markup"
     suffix: ".html"
+=======
+    url: https://author-p155453-e1648365.adobeaemcloud.com/bin/franklin.delivery/ezhiloli/infyEDSforms/main
+    type: "markup"
+    suffix: '.html'
+>>>>>>> de633a8 (Add mountpoints configuration to fstab.yaml)
